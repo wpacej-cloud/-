@@ -1,0 +1,8 @@
+{
+    "secret": "bff7007ce0938eeeec7add961999b4d3",
+    "uid": 520280908,
+    "max_play_steps": 225,
+    "beam_width": 16,
+    "time_limit": 6.0,
+    "reserve_moves": 3
+}
